@@ -1,0 +1,26 @@
+# Permissions
+
+[Overview](English) · [Commands](Commands) · [Deutsch](Berechtigungen)
+
+Individual permissions are disabled by default. Server operators receive ethriaaddons.admin. A permissions plugin can override these defaults.
+
+| Permission | Access | Default |
+| --- | --- | --- |
+| ethriaaddons.admin | All EthriaAddons command permissions, including reload. | OP |
+| ethriaaddons.command.* | Parent permission for all addon commands. | None |
+| ethriaaddons.command.ethriaaddon.reload | Reload configuration and language. | None |
+| ethriaaddons.command.locatebiome.use | Use LocateBiome. | None |
+| ethriaaddons.command.locatebiome.* | LocateBiome permissions. | None |
+| ethriaaddons.command.dragoneggcutter.give | Give Dragon Egg Cutter items. | None |
+| ethriaaddons.command.dragoneggcutter.* | Dragon Egg Cutter permissions. | None |
+| ethriaaddons.command.holopanel.create | Create panel names. | None |
+| ethriaaddons.command.holopanel.editor | Open the HoloPanel editor. | None |
+| ethriaaddons.command.holopanel.set | Get the HoloPanel placement tool. | None |
+| ethriaaddons.command.holopanel.remove | Get the HoloPanel position removal tool. | None |
+| ethriaaddons.command.holopanel.delete | Delete HoloPanels and confirm deletion. | None |
+| ethriaaddons.command.holopanel.reload | Reload saved holograms. | None |
+| ethriaaddons.command.holopanel.* | All HoloPanel permissions. | None |
+
+Parent permissions inherit their child permissions. /holopanel help does not require a HoloPanel-specific permission. See the addon pages for details.
+
+More topics: [Overview](English), [Commands](Commands), [Dragon Egg Cutter](DragonEggCutter-en), [LocateBiome](LocateBiome-en), [HoloPanel permissions](HoloPanel-Permissions-en).

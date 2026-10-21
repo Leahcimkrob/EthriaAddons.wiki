@@ -1,0 +1,28 @@
+## EthriaAddons
+
+- [Startseite / Home](Home)
+- [GitHub](https://github.com/Leahcimkrob/EthriaAddons)
+- Deutsch
+  - [Übersicht](Deutsch)
+  - [Installation und erste Schritte](Install-Deutsch)
+  - [Befehle](Befehle)
+  - [Berechtigungen](Berechtigungen)
+  - [Dragon-Egg-Schneider](DragonEggCutter-de)
+  - [LocateBiome](LocateBiome-de)
+  - [HoloPanel Übersicht](HoloPanel-de)
+  - [HoloPanel Funktionen](HoloPanel-Funktionen-de)
+  - [HoloPanel Effekte](HoloPanel-Effekte-de)
+  - [HoloPanel Befehle](HoloPanel-Befehle-de)
+  - [HoloPanel Berechtigungen](HoloPanel-Berechtigungen-de)
+- English
+  - [Overview](English)
+  - [Install and first steps](Install-English)
+  - [Commands](Commands)
+  - [Permissions](Permissions)
+  - [Dragon Egg Cutter](DragonEggCutter-en)
+  - [LocateBiome](LocateBiome-en)
+  - [HoloPanel overview](HoloPanel-en)
+  - [HoloPanel features](HoloPanel-Features-en)
+  - [HoloPanel effects](HoloPanel-Effects-en)
+  - [HoloPanel commands](HoloPanel-Commands-en)
+  - [HoloPanel permissions](HoloPanel-Permissions-en)
