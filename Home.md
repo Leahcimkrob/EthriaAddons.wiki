@@ -1,1 +1,6 @@
-Welcome to the EthriaAddons wiki!
+# EthriaAddons Wiki
+
+## HoloPanel
+
+- [HoloPanel-Wiki (Deutsch)](HoloPanel-de)
+- [HoloPanel Wiki (English)](HoloPanel-en)
