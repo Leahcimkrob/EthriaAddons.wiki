@@ -2,13 +2,14 @@
 
 [Home and language selection](Home) · [Deutsche Übersicht](Deutsch)
 
-EthriaAddons bundles three addons for Paper servers. Each addon can be enabled or disabled individually in the main configuration.
+EthriaAddons bundles several addons for Paper servers. Each addon can be enabled or disabled individually in the main configuration.
 
 ## Addons
 
 - **Dragon Egg Cutter:** Configurable items break dragon eggs with a left-click. Item types, names, lore and CustomModelData are configured in Addons/dragonegg.yml.
 - **LocateBiome:** Searches for a specified biome in the current world. A successful search charges the configured Vault fee and starts a cooldown.
 - **HoloPanel:** Manages formatted text panels with multiple placements, a GUI editor, and optional CMI or DecentHolograms renderers.
+- **AutoMessage:** Manages server-specific chat messages with a GUI editor, a separate SQLite or MySQL database and timed broadcasts of active messages.
 
 ## Using the addons
 
@@ -30,5 +31,6 @@ Vault is a plugin dependency. LocateBiome also needs an active Vault economy pro
 - [Dragon Egg Cutter](DragonEggCutter-en)
 - [LocateBiome](LocateBiome-en)
 - [HoloPanel Wiki](HoloPanel-en)
+- [AutoMessage: features and configuration](AutoMessage-en)
 
 [EthriaAddons on GitHub](https://github.com/Leahcimkrob/EthriaAddons)

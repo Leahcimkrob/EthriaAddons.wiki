@@ -17,10 +17,20 @@ Pflichtangaben stehen in Winkelklammern; eckige Klammern kennzeichnen optionale 
 | <code>/holopanel remove &lt;Name&gt;</code> | Positions-Entferntool für das Panel erhalten. Nur im Spiel. | ethriaaddons.command.holopanel.remove |
 | <code>/holopanel delete &lt;Name&gt;</code> | Panel-Löschung starten. | ethriaaddons.command.holopanel.delete |
 | /holopanel reload | Gespeicherte HoloPanel-Hologramme neu laden. | ethriaaddons.command.holopanel.reload |
+| /automessage oder /automessage help | Automessage-Hilfe anzeigen. | Keine spezielle Berechtigung |
+| <code>/automessage create &lt;Name&gt;</code> | Nachricht mit dem konfigurierten Standardtext erstellen. | ethriaaddons.command.automessage.create |
+| /automessage editor | Nachrichtenübersicht öffnen. | ethriaaddons.command.automessage.editor |
+| <code>/automessage view &lt;Name&gt;</code> | Nachricht auf dem zugeordneten Server im Chat ausgeben. | ethriaaddons.command.automessage.view |
+| <code>/automessage delete &lt;Name&gt;</code> | Nachricht löschen. | ethriaaddons.command.automessage.delete |
+| /automessage config | GUI für Intervall, Reihenfolge und Standardtext öffnen. | ethriaaddons.command.automessage.config |
+| /automessage debug | Servername und Zeit bis zur nächsten Nachricht anzeigen. | ethriaaddons.command.automessage.debug |
+| /automessage reload | AutoMessage-Konfiguration neu laden. | ethriaaddons.command.automessage.reload |
 
 HoloPanel-Löschungen werden im Chat durch die Schaltflächen bestätigt oder durch die Eingabe von confirm bzw. cancel abgebrochen. Diese Antworten werden während der offenen Abfrage abgefangen. /holopanel reload lädt Hologramme neu; für Konfigurationsänderungen verwende /ethriaaddon reload.
 
 Befehls-Aliasse können in command_aliases in config.yml eingerichtet werden. Standardmäßig sind holo für holopanel und hpcreate für holopanel create definiert.
 
 Weitere Themen: [Übersicht](Deutsch), [Berechtigungen](Berechtigungen), [Installation](Install-Deutsch).
+
+In der AutoMessage-Übersicht zeigt Shift-Linksklick eine Vorschau im eigenen Chat; Rechtsklick öffnet die Details. Die Einstellungen und Scheduler-Ausgabe sind unter [AutoMessage](AutoMessage-de) beschrieben.
 

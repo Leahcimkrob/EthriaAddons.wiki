@@ -23,6 +23,8 @@
     - [Effekte und Formatierung](HoloPanel-Effekte-de)
     - [Befehle](HoloPanel-Befehle-de)
     - [Berechtigungen](HoloPanel-Berechtigungen-de)
+  - AutoMessage
+    - [Funktionen und Konfiguration](AutoMessage-de)
 - English
   - [Overview](English)
   - [Install and first steps](Install-English)
@@ -44,3 +46,5 @@
     - [Effects and formatting](HoloPanel-Effects-en)
     - [Commands](HoloPanel-Commands-en)
     - [Permissions](HoloPanel-Permissions-en)
+  - AutoMessage
+    - [Features and configuration](AutoMessage-en)
