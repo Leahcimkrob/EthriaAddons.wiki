@@ -50,3 +50,11 @@ The value is in pixels and is clamped to 1–512. Configuration files are create
 - Deleting a panel removes the panel and all of its positions. Deletion requires confirmation.
 
 More topics: [Effects and formatting](HoloPanel-Effects-en.md), [Commands](HoloPanel-Commands-en.md), [Permissions](HoloPanel-Permissions-en.md).
+
+## Overview and teleporting
+
+The panel overview icon lore shows both actions: left-click opens teleport selection, while right-click opens the editor.
+
+If a panel has exactly one saved location on the current server, left-click teleports there directly. If it has multiple locations, a selector opens. Each Ender Eye represents one location; its lore shows the world and coordinates, followed by a blank line and a click-to-teleport hint. Click an Ender Eye to teleport to that location. The selector has three rows for locations and a separate button row.
+
+Teleporting uses the hologram position stored in the database. The horizontal position is adjusted using the 0.05-block wall offset: when the fractional coordinate on the detected X or Z axis is `.05`, `+2` is applied; otherwise, `-2` is applied. Height is calculated from the stored Y coordinate, `+0.25`, and the selected panel height. On arrival, the player faces the hologram.

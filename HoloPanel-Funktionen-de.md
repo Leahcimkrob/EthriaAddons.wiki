@@ -50,3 +50,11 @@ Die Höhe ist in Pixeln angegeben und wird auf 1 bis 512 begrenzt. Konfiguration
 - Eine Panel-Löschung entfernt das Panel und alle zugehörigen Positionen. Die Löschung muss bestätigt werden.
 
 Weitere Themen: [Effekte und Formatierung](HoloPanel-Effekte-de.md), [Befehle](HoloPanel-Befehle-de.md), [Berechtigungen](HoloPanel-Berechtigungen-de.md).
+
+## Übersicht und Teleportieren
+
+In der Panel-Übersicht zeigt die Lore des Symbols die beiden Aktionen: Linksklick öffnet den Teleport, Rechtsklick die Bearbeitungsansicht.
+
+Hat ein Panel genau einen gespeicherten Standort auf dem aktuellen Server, teleportiert der Linksklick direkt dorthin. Bei mehreren Standorten öffnet sich eine Auswahl. Jedes Enderauge steht für einen Standort; Welt und Koordinaten stehen in der Lore. Unter den Koordinaten folgt eine Leerzeile und der Hinweis „Klicken zum Teleportieren“. Ein Klick auf das Enderauge teleportiert zum gewählten Standort. Die Auswahl zeigt drei Reihen mit Standorten und eine separate Buttonzeile.
+
+Der Teleport verwendet die gespeicherte Position des Hologramms. Die horizontale Position wird anhand des 0,05-Block-Wandabstands korrigiert: Bei einem Nachkommateil von `.05` wird auf der erkannten X- oder Z-Achse `+2` addiert, andernfalls `-2`. Die Höhe wird aus der gespeicherten Y-Koordinate, `+0,25` und der ausgewählten Panelhöhe berechnet. Beim Ankommen ist der Blick auf das Hologramm gerichtet.
