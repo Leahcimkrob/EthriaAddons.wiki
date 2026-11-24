@@ -27,7 +27,7 @@
     - [Übersicht](AutoMessage-Übersicht-de)
     - [Funktionen und Konfiguration](AutoMessage-de)
     - [Effekte und Formatierung](AutoMessage-Effekte-de)
-    - [Befehle](Befehle#automessage)
+    - [AutoMessage-Befehle](AutoMessage-Befehle-de)
     - [Berechtigungen](Berechtigungen#automessage)
 - English
   - [Overview](English)
@@ -54,5 +54,5 @@
     - [Overview](AutoMessage-Overview-en)
     - [Features and configuration](AutoMessage-en)
     - [Effects and formatting](AutoMessage-Effects-en)
-    - [Commands](Commands#automessage)
+    - [AutoMessage commands](AutoMessage-Commands-en)
     - [Permissions](Permissions#automessage)

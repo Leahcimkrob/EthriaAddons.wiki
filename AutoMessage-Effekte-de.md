@@ -1,6 +1,6 @@
 # AutoMessage: Effekte und Formatierung (Deutsch)
 
-[Übersicht](AutoMessage-Übersicht-de) · [Funktionen und Konfiguration](AutoMessage-de) · [Befehle](Befehle) · [Berechtigungen](Berechtigungen) · [Effects in English](AutoMessage-Effects-en)
+[Übersicht](AutoMessage-Übersicht-de) · [Funktionen und Konfiguration](AutoMessage-de) · [AutoMessage-Befehle](AutoMessage-Befehle-de) · [Berechtigungen](Berechtigungen) · [Effects in English](AutoMessage-Effects-en)
 
 AutoMessage verarbeitet Nachrichten mit MiniMessage. Die Tags können im Nachrichtentext verwendet werden. Das konfigurierte Präfix wird jeder Zeile vorangestellt.
 
@@ -42,4 +42,4 @@ ItemsAdder muss Text Effects aktiviert und ein Resourcepack mit den Text-Effects
 
 Weitere Einrichtungshinweise stehen in der [ItemsAdder-Dokumentation zu Text Effects](https://wiki.itemsadder.com/adding-content/text-effects-1.17%2B/).
 
-Weitere Themen: [Funktionen](AutoMessage-de.md), [Befehle](Befehle.md), [Berechtigungen](Berechtigungen.md).
+Weitere Themen: [Funktionen](AutoMessage-de), [AutoMessage-Befehle](AutoMessage-Befehle-de), [Berechtigungen](Berechtigungen).

@@ -1,6 +1,6 @@
 # AutoMessage: Features (English)
 
-[Overview](AutoMessage-Overview-en) · [Effects and formatting](AutoMessage-Effects-en) · [Commands](Commands) · [Permissions](Permissions) · [Funktionen auf Deutsch](AutoMessage-de)
+[Overview](AutoMessage-Overview-en) · [Effects and formatting](AutoMessage-Effects-en) · [AutoMessage commands](AutoMessage-Commands-en) · [Permissions](Permissions) · [Funktionen auf Deutsch](AutoMessage-de)
 
 AutoMessage manages chat messages for Paper servers. Each message has a name, multiline text and an optional item. The item is stored in the database as Base64. AutoMessage uses a database configuration separate from HoloPanel.
 
@@ -52,4 +52,4 @@ LuckPerms is used to determine the server name, which is stored when a message i
 
 GUI layouts, slots, materials and optional HeadDatabase or ItemsAdder buttons are configured in `automessageGUi.yml` in the same directory. Use `/ethriaaddon reload` to reload configuration files. `/automessage reload` reloads the AutoMessage configuration.
 
-More topics: [Effects and formatting](AutoMessage-Effects-en.md), [Commands](Commands.md), [Permissions](Permissions.md).
+More topics: [Effects and formatting](AutoMessage-Effects-en), [AutoMessage commands](AutoMessage-Commands-en), [Permissions](Permissions).

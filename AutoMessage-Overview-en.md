@@ -4,7 +4,7 @@ AutoMessage manages chat messages and broadcasts them to assigned Paper servers 
 
 - [Features and configuration](AutoMessage-en)
 - [Effects and formatting examples](AutoMessage-Effects-en)
-- [Commands](Commands)
+- [AutoMessage commands](AutoMessage-Commands-en)
 - [Permissions](Permissions)
 
 ## Quick start

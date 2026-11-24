@@ -1,6 +1,6 @@
 # AutoMessage: Effects and formatting (English)
 
-[Overview](AutoMessage-Overview-en) · [Features and configuration](AutoMessage-en) · [Commands](Commands) · [Permissions](Permissions) · [Effekte auf Deutsch](AutoMessage-Effekte-de)
+[Overview](AutoMessage-Overview-en) · [Features and configuration](AutoMessage-en) · [AutoMessage commands](AutoMessage-Commands-en) · [Permissions](Permissions) · [Effekte auf Deutsch](AutoMessage-Effekte-de)
 
 AutoMessage parses message text with MiniMessage. You can use the tags below in message text. The configured prefix is added before every line.
 
@@ -42,4 +42,4 @@ ItemsAdder must have Text Effects enabled and provide a resource pack containing
 
 See the [ItemsAdder Text Effects documentation](https://wiki.itemsadder.com/adding-content/text-effects-1.17%2B/) for setup details.
 
-More topics: [Features](AutoMessage-en.md), [Commands](Commands.md), [Permissions](Permissions.md).
+More topics: [Features](AutoMessage-en), [AutoMessage commands](AutoMessage-Commands-en), [Permissions](Permissions).

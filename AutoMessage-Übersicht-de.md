@@ -4,7 +4,7 @@ AutoMessage verwaltet Chatnachrichten und sendet sie in konfigurierten Abstände
 
 - [Funktionen und Konfiguration](AutoMessage-de)
 - [Effekte und Formatierungsbeispiele](AutoMessage-Effekte-de)
-- [Befehle](Befehle)
+- [AutoMessage-Befehle](AutoMessage-Befehle-de)
 - [Berechtigungen](Berechtigungen)
 
 ## Schnellstart
