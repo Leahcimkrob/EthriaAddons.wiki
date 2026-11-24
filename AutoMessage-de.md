@@ -1,10 +1,10 @@
-# AutoMessage
+# AutoMessage: Funktionen (Deutsch)
 
-[Übersicht](Deutsch) · [Befehle](Befehle) · [Berechtigungen](Berechtigungen) · [English](AutoMessage-en)
+[Übersicht](AutoMessage-Übersicht-de.md) · [Effekte und Formatierung](AutoMessage-Effekte-de.md) · [Befehle](Befehle.md#automessage) · [Berechtigungen](Berechtigungen.md#automessage) · [Features in English](AutoMessage-en.md)
 
 AutoMessage verwaltet Nachrichten für Paper-Server. Jede Nachricht hat einen Namen, einen mehrzeiligen Text und ein optionales Item. Das Item wird als Base64 in der Datenbank gespeichert. Die Datenbank ist unabhängig von HoloPanel konfigurierbar.
 
-## Nachrichtenübersicht und Bearbeitung
+## Nachrichten und Editor
 
 Mit `/automessage editor` öffnet sich die Übersicht. Das Nachrichten-Item zeigt den Namen und die Serverzuordnungen. Der Wollblock darunter zeigt, ob die Nachricht auf diesem Server aktiv ist. Ein Klick schaltet die Zuordnung zum aktuellen Server um. Diese Zuordnung steuert die automatische Ausgabe.
 
@@ -16,7 +16,7 @@ Mit `/automessage editor` öffnet sich die Übersicht. Das Nachrichten-Item zeig
 
 `/automessage preview <Name>` zeigt eine Vorschau nur im eigenen Chat. `/automessage view <Name>` sendet die Nachricht an alle Spielenden auf diesem Server. Beide manuellen Befehle funktionieren unabhängig von der Serverzuordnung und dem Status im Wollblock. Das konfigurierte Präfix steht vor jeder Zeile.
 
-## Serverübergreifende Nachrichten und Datenbankkonvertierung
+## Serverzuordnung und Datenbankkonvertierung
 
 Mit `crossserver: true` in `automessage.yml` können Nachrichten in der Server-GUI mehreren Servern zugeordnet werden. Bei `crossserver: false` bleibt die Server-GUI ausgeblendet; die lokale Zuordnung lässt sich weiterhin über den Wollblock umschalten. Neue Nachrichten werden dem aktuellen Server zugeordnet.
 
@@ -29,8 +29,10 @@ Der Scheduler liest die Nachrichten aus der AutoMessage-Datenbank und sendet ein
 | Wert | Auswahl |
 | --- | --- |
 | `RANDOM` | Wählt bei jedem Intervall zufällig eine passende Nachricht. |
-| `ASC` | Geht wiederholt in aufsteigender ID-Reihenfolge durch die Nachrichten. |
-| `DESC` | Geht wiederholt in absteigender ID-Reihenfolge durch die Nachrichten. |
+| `ASC` | Geht wiederholt in aufsteigender Nachrichten-ID-Reihenfolge durch die zugeordneten Nachrichten. |
+| `DESC` | Geht wiederholt in absteigender Nachrichten-ID-Reihenfolge durch die zugeordneten Nachrichten. |
+
+Der Aktivierungsstatus gilt pro Serverzuordnung. Eine deaktivierte Nachricht kann weiterhin manuell mit `view` oder `preview` ausgelöst werden.
 
 ## Konfiguration
 
@@ -50,6 +52,6 @@ Der Servername wird über LuckPerms bestimmt und beim Erstellen in der Datenbank
 
 Das Layout der GUIs, Slots, Materialien und optionalen HeadDatabase- oder ItemsAdder-Buttons steht in `automessageGUi.yml` im selben Ordner. Änderungen an den Konfigurationen werden mit `/ethriaaddon reload` neu geladen. `/automessage reload` lädt die AutoMessage-Konfiguration erneut.
 
-## Befehle und Rechte
+## Weitere Themen
 
-Die Befehle und ihre Unterberechtigungen sind in der [Befehlsübersicht](Befehle) und [Berechtigungsübersicht](Berechtigungen) aufgeführt. Alle AutoMessage-Unterberechtigungen sind standardmäßig OP-Rechte; `help` benötigt keine spezielle Berechtigung.
+Weitere Themen: [Effekte und Formatierung](AutoMessage-Effekte-de.md), [Befehle](Befehle.md), [Berechtigungen](Berechtigungen.md).

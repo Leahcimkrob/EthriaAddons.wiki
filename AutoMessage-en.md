@@ -1,10 +1,10 @@
-# AutoMessage
+# AutoMessage: Features (English)
 
-[Overview](English) · [Commands](Commands) · [Permissions](Permissions) · [Deutsch](AutoMessage-de)
+[Overview](AutoMessage-Overview-en.md) · [Effects and formatting](AutoMessage-Effects-en.md) · [Commands](Commands.md#automessage) · [Permissions](Permissions.md#automessage) · [Funktionen auf Deutsch](AutoMessage-de.md)
 
 AutoMessage manages chat messages for Paper servers. Each message has a name, multiline text and an optional item. The item is stored in the database as Base64. AutoMessage uses a database configuration separate from HoloPanel.
 
-## Message overview and editing
+## Messages and editor
 
 Run `/automessage editor` to open the overview. Each message item displays its name and server assignments. The wool block below it shows whether the message is enabled on the current server. Clicking it toggles the current server assignment, which controls automatic broadcasting.
 
@@ -16,7 +16,7 @@ Run `/automessage editor` to open the overview. Each message item displays its n
 
 `/automessage preview <Name>` shows a preview only to you. `/automessage view <Name>` broadcasts the message to all players on the current server. Both manual commands work regardless of server assignment and wool-block status. The configured prefix is added before every line.
 
-## Cross-server messages and database conversion
+## Server assignments and database conversion
 
 Set `crossserver: true` in `automessage.yml` to enable the per-message server assignment GUI. When `crossserver: false`, that GUI is hidden, but the wool block can still toggle the local server assignment. New messages are assigned to the current server by default.
 
@@ -29,8 +29,10 @@ The scheduler reads messages from the AutoMessage database and broadcasts one me
 | Value | Selection |
 | --- | --- |
 | `RANDOM` | Selects a matching message randomly at each interval. |
-| `ASC` | Repeats through messages in ascending ID order. |
-| `DESC` | Repeats through messages in descending ID order. |
+| `ASC` | Repeats through assigned messages in ascending message ID order. |
+| `DESC` | Repeats through assigned messages in descending message ID order. |
+
+Activation is tracked per server assignment. A disabled message can still be triggered manually with `view` or `preview`.
 
 ## Configuration
 
@@ -50,4 +52,4 @@ LuckPerms is used to determine the server name, which is stored when a message i
 
 GUI layouts, slots, materials and optional HeadDatabase or ItemsAdder buttons are configured in `automessageGUi.yml` in the same directory. Use `/ethriaaddon reload` to reload configuration files. `/automessage reload` reloads the AutoMessage configuration.
 
-See the [command reference](Commands) and [permissions](Permissions) for commands and their sub-permissions. AutoMessage sub-permissions default to OP; `help` does not require a specific permission.
+More topics: [Effects and formatting](AutoMessage-Effects-en.md), [Commands](Commands.md), [Permissions](Permissions.md).
