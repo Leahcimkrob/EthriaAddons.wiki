@@ -2,19 +2,25 @@
 
 [Overview](English) · [Commands](Commands) · [Permissions](Permissions) · [Deutsch](AutoMessage-de)
 
-AutoMessage manages chat messages for the current Paper server. Each message has a name, multiline text, an optional item and an active state. The item is stored in the database as Base64. AutoMessage uses a database configuration separate from HoloPanel.
+AutoMessage manages chat messages for Paper servers. Each message has a name, multiline text and an optional item. The item is stored in the database as Base64. AutoMessage uses a database configuration separate from HoloPanel.
 
 ## Message overview and editing
 
-Run `/automessage editor` to open the overview. Each message item displays its name, with its status item directly below it. Clicking the status toggles the message between active and disabled.
+Run `/automessage editor` to open the overview. Each message item displays its name and server assignments. The wool block below it shows whether the message is enabled on the current server. Clicking it toggles the current server assignment, which controls automatic broadcasting.
 
-- **Shift-left-click** a message item to preview it in your own chat.
+- **Shift-left-click** a message item to run the message through `/automessage view` and broadcast it to all players.
 - **Right-click** to open the detail GUI.
 - In the detail GUI, the chest opens item editing. The item is saved when the inventory closes.
 - The crafting table opens text editing: left-click previews the message in your own chat; right-click opens the Paper dialog for its name and text.
 - The delete item starts a deletion confirmation.
 
-A preview displays a divider followed by each message line. `/automessage view <Name>` broadcasts the message to players on the current server. The configured prefix is added before every line.
+`/automessage preview <Name>` shows a preview only to you. `/automessage view <Name>` broadcasts the message to all players on the current server. Both manual commands work regardless of server assignment and wool-block status. The configured prefix is added before every line.
+
+## Cross-server messages and database conversion
+
+Set `crossserver: true` in `automessage.yml` to enable the per-message server assignment GUI. When `crossserver: false`, that GUI is hidden, but the wool block can still toggle the local server assignment. New messages are assigned to the current server by default.
+
+`/automessage convert <sqlite|mysql> <sqlite|mysql>` merges messages from the source database into the target. Messages with the same name and description are treated as the same message and their server assignments are combined. If the name matches but the description differs, the imported message is added with a unique name suffix. Message and server IDs are mapped to the IDs in the target database.
 
 ## Automatic messages
 
@@ -38,6 +44,7 @@ AutoMessage settings are in `plugins/EthriaAddons/Addons/AutoMesssage/automessag
 | `AutomessageInterval` | Time between automatic messages, in minutes. |
 | `AutomessageView` | Automatic selection order: `RANDOM`, `ASC` or `DESC`. |
 | `AutomessageDefaultText` | YAML list with one message line per entry. New messages use these lines as their initial text. |
+| `crossserver` | Enables the GUI for assigning a message to multiple servers. |
 
 LuckPerms is used to determine the server name, which is stored when a message is created. The main `plugins/EthriaAddons/config.yml` contains `AutoMessage: true` to enable the addon and `AutomessagePrefix` for the prefix added to each chat line.
 

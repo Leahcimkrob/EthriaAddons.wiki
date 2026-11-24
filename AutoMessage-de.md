@@ -2,19 +2,25 @@
 
 [Übersicht](Deutsch) · [Befehle](Befehle) · [Berechtigungen](Berechtigungen) · [English](AutoMessage-en)
 
-AutoMessage verwaltet Nachrichten für den Chat des jeweiligen Paper-Servers. Jede Nachricht hat einen Namen, einen mehrzeiligen Text, ein optionales Item und einen Aktiv-Status. Das Item wird als Base64 in der Datenbank gespeichert. Die Datenbank ist unabhängig von HoloPanel konfigurierbar.
+AutoMessage verwaltet Nachrichten für Paper-Server. Jede Nachricht hat einen Namen, einen mehrzeiligen Text und ein optionales Item. Das Item wird als Base64 in der Datenbank gespeichert. Die Datenbank ist unabhängig von HoloPanel konfigurierbar.
 
 ## Nachrichtenübersicht und Bearbeitung
 
-Mit `/automessage editor` öffnet sich die Übersicht. Das Nachrichten-Item zeigt den Namen; direkt darunter befindet sich das Status-Item. Ein Klick auf den Status schaltet die Nachricht zwischen aktiv und deaktiviert um.
+Mit `/automessage editor` öffnet sich die Übersicht. Das Nachrichten-Item zeigt den Namen und die Serverzuordnungen. Der Wollblock darunter zeigt, ob die Nachricht auf diesem Server aktiv ist. Ein Klick schaltet die Zuordnung zum aktuellen Server um. Diese Zuordnung steuert die automatische Ausgabe.
 
-- **Shift-Linksklick** auf ein Nachrichten-Item zeigt eine Vorschau im eigenen Chat.
+- **Shift-Linksklick** auf ein Nachrichten-Item löst die Nachricht mit `/automessage view` aus und sendet sie an alle Spieler.
 - **Rechtsklick** öffnet die Detail-GUI.
 - In der Detail-GUI öffnet die Truhe die Item-Bearbeitung. Das Item wird beim Schließen gespeichert.
 - Die Werkbank öffnet die Textbearbeitung: Linksklick zeigt eine Vorschau im eigenen Chat, Rechtsklick öffnet den Paper-Dialog für Name und Nachricht.
 - Das Lösch-Item startet die Löschbestätigung.
 
-Eine Vorschau zeigt eine Trennzeile und danach jede Nachrichtenzeile einzeln. Beim Aufruf über `/automessage view <Name>` wird die Nachricht an alle Spielenden auf diesem Server ausgegeben. Das konfigurierte Präfix steht vor jeder Zeile.
+`/automessage preview <Name>` zeigt eine Vorschau nur im eigenen Chat. `/automessage view <Name>` sendet die Nachricht an alle Spielenden auf diesem Server. Beide manuellen Befehle funktionieren unabhängig von der Serverzuordnung und dem Status im Wollblock. Das konfigurierte Präfix steht vor jeder Zeile.
+
+## Serverübergreifende Nachrichten und Datenbankkonvertierung
+
+Mit `crossserver: true` in `automessage.yml` können Nachrichten in der Server-GUI mehreren Servern zugeordnet werden. Bei `crossserver: false` bleibt die Server-GUI ausgeblendet; die lokale Zuordnung lässt sich weiterhin über den Wollblock umschalten. Neue Nachrichten werden dem aktuellen Server zugeordnet.
+
+`/automessage convert <sqlite|mysql> <sqlite|mysql>` führt Nachrichten aus der Quell-Datenbank in die Zieldatenbank zusammen. Stimmen Name und Beschreibung überein, wird die vorhandene Nachricht verwendet und ihre Serverzuordnungen werden ergänzt. Bei gleichem Namen mit abweichender Beschreibung wird eine zusätzliche Nachricht mit eindeutigem Namenssuffix angelegt. Nachrichten- und Server-IDs werden beim Zusammenführen auf die IDs der Zieldatenbank abgebildet.
 
 ## Automatische Ausgabe
 
@@ -38,6 +44,7 @@ Die Datei `plugins/EthriaAddons/Addons/AutoMesssage/automessage.yml` enthält di
 | `AutomessageInterval` | Zeit zwischen automatischen Nachrichten in Minuten. |
 | `AutomessageView` | Reihenfolge der automatischen Auswahl: `RANDOM`, `ASC` oder `DESC`. |
 | `AutomessageDefaultText` | YAML-Liste mit je einer Textzeile. Diese Zeilen werden beim Erstellen als Standardtext übernommen. |
+| `crossserver` | Aktiviert die GUI zur Zuordnung einer Nachricht an mehrere Server. |
 
 Der Servername wird über LuckPerms bestimmt und beim Erstellen in der Datenbank hinterlegt. Die Hauptdatei `plugins/EthriaAddons/config.yml` enthält `AutoMessage: true` zum Aktivieren des Addons und `AutomessagePrefix` für das Präfix vor jeder Chatzeile.
 
