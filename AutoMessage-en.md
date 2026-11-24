@@ -1,6 +1,6 @@
 # AutoMessage: Features (English)
 
-[Overview](AutoMessage-Overview-en.md) · [Effects and formatting](AutoMessage-Effects-en.md) · [Commands](Commands.md#automessage) · [Permissions](Permissions.md#automessage) · [Funktionen auf Deutsch](AutoMessage-de.md)
+[Overview](AutoMessage-Overview-en) · [Effects and formatting](AutoMessage-Effects-en) · [Commands](Commands) · [Permissions](Permissions) · [Funktionen auf Deutsch](AutoMessage-de)
 
 AutoMessage manages chat messages for Paper servers. Each message has a name, multiline text and an optional item. The item is stored in the database as Base64. AutoMessage uses a database configuration separate from HoloPanel.
 

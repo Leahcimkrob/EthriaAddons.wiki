@@ -1,6 +1,6 @@
 # AutoMessage: Effekte und Formatierung (Deutsch)
 
-[Übersicht](AutoMessage-Übersicht-de.md) · [Funktionen und Konfiguration](AutoMessage-de.md) · [Befehle](Befehle.md#automessage) · [Berechtigungen](Berechtigungen.md#automessage) · [Effects in English](AutoMessage-Effects-en.md)
+[Übersicht](AutoMessage-Übersicht-de) · [Funktionen und Konfiguration](AutoMessage-de) · [Befehle](Befehle) · [Berechtigungen](Berechtigungen) · [Effects in English](AutoMessage-Effects-en)
 
 AutoMessage verarbeitet Nachrichten mit MiniMessage. Die Tags können im Nachrichtentext verwendet werden. Das konfigurierte Präfix wird jeder Zeile vorangestellt.
 

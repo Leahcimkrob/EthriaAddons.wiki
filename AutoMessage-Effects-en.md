@@ -1,6 +1,6 @@
 # AutoMessage: Effects and formatting (English)
 
-[Overview](AutoMessage-Overview-en.md) · [Features and configuration](AutoMessage-en.md) · [Commands](Commands.md#automessage) · [Permissions](Permissions.md#automessage) · [Effekte auf Deutsch](AutoMessage-Effekte-de.md)
+[Overview](AutoMessage-Overview-en) · [Features and configuration](AutoMessage-en) · [Commands](Commands) · [Permissions](Permissions) · [Effekte auf Deutsch](AutoMessage-Effekte-de)
 
 AutoMessage parses message text with MiniMessage. You can use the tags below in message text. The configured prefix is added before every line.
 

@@ -1,7 +1,17 @@
-# AutoMessage
+# AutoMessage-Wiki (Deutsch)
 
-[Übersicht](Deutsch.md) · [Funktionen und Konfiguration](AutoMessage-de.md) · [Effekte und Formatierung](AutoMessage-Effekte-de.md) · [Befehle](Befehle.md#automessage) · [Berechtigungen](Berechtigungen.md#automessage) · [English](AutoMessage-Overview-en.md)
+AutoMessage verwaltet Chatnachrichten und sendet sie in konfigurierten Abständen an die zugeordneten Paper-Server. Wähle ein Thema:
 
-AutoMessage verwaltet Chatnachrichten und gibt sie in konfigurierten Abständen automatisch auf den zugeordneten Paper-Servern aus. Nachrichten werden zentral gespeichert und können je nach Einstellung einem oder mehreren Servern zugeordnet werden.
+- [Funktionen und Konfiguration](AutoMessage-de)
+- [Effekte und Formatierungsbeispiele](AutoMessage-Effekte-de)
+- [Befehle](Befehle)
+- [Berechtigungen](Berechtigungen)
 
-Weitere Informationen findest du unter [Funktionen und Konfiguration](AutoMessage-de.md). Dort stehen Editor-Bedienung, Datenbankkonvertierung, Einstellungen und automatische Ausgabe.
+## Schnellstart
+
+1. Aktiviere `AutoMessage: true` in `plugins/EthriaAddons/config.yml`.
+2. Erstelle eine Nachricht mit `/automessage create <Name>`.
+3. Öffne `/automessage editor`, bearbeite Text und optionales Item.
+4. Aktiviere die Nachricht auf dem aktuellen Server über den Wollblock in der Übersicht.
+
+Siehe auch die [englische AutoMessage-Wiki](AutoMessage-Overview-en).

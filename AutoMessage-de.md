@@ -1,6 +1,6 @@
 # AutoMessage: Funktionen (Deutsch)
 
-[Übersicht](AutoMessage-Übersicht-de.md) · [Effekte und Formatierung](AutoMessage-Effekte-de.md) · [Befehle](Befehle.md#automessage) · [Berechtigungen](Berechtigungen.md#automessage) · [Features in English](AutoMessage-en.md)
+[Übersicht](AutoMessage-Übersicht-de) · [Effekte und Formatierung](AutoMessage-Effekte-de) · [Befehle](Befehle) · [Berechtigungen](Berechtigungen) · [Features in English](AutoMessage-en)
 
 AutoMessage verwaltet Nachrichten für Paper-Server. Jede Nachricht hat einen Namen, einen mehrzeiligen Text und ein optionales Item. Das Item wird als Base64 in der Datenbank gespeichert. Die Datenbank ist unabhängig von HoloPanel konfigurierbar.
 
