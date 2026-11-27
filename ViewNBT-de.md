@@ -1,8 +1,8 @@
 # ViewNBT (Deutsch)
 
-[Zur Wiki-Startseite](Home) · [Befehle](Befehle) · [Berechtigungen](Berechtigungen)
+[Zur Wiki-Startseite](Home) · [ViewNBT in English](ViewNBT-en)
 
-ViewNBT zeigt die serialisierten Itemdaten in einem Paper-Dialog an. Die angezeigten Daten können in die Zwischenablage kopiert werden. Der Vergleich zeigt geänderte Felder und Werte und bietet ebenfalls eine Kopierfunktion.
+ViewNBT zeigt die serialisierten Daten des Items in der Haupthand in einem Paper-Dialog. Der Inhalt kann in die Zwischenablage kopiert werden. Items lassen sich über eine Vergleichs-GUI gegenüberstellen; der Dialog zeigt die Unterschiede und bietet ebenfalls eine Kopierfunktion.
 
 ## Befehl
 
@@ -10,28 +10,24 @@ ViewNBT zeigt die serialisierten Itemdaten in einem Paper-Dialog an. Die angezei
 /viewnbt
 ~~~
 
-Zeigt die serialisierten Daten des Items in der Haupthand. Das Item wird dabei nicht verändert.
+Zeigt die serialisierten Daten des Items in der Haupthand, ohne es zu verändern.
 
 ~~~text
 /viewnbt compare
 ~~~
 
-Öffnet eine Vergleichs-GUI mit zwei Ablageplätzen. Lege die beiden Items dort ab und wähle **Vergleichen**. Der Paper-Dialog listet die Unterschiede auf. Beim Schließen der GUI werden eingelegte Items ins Inventar zurückgelegt; wenn dort kein Platz ist, werden sie fallengelassen.
-
-Alternativ kann direkt mit einem Inventarslot verglichen werden:
+Öffnet eine GUI mit zwei Ablageplätzen. Lege beide Items hinein und klicke auf **Vergleichen**. Es werden nur Unterschiede angezeigt. Eingelegte Items werden beim Schließen zurück ins Inventar gelegt; wenn dort kein Platz ist, werden sie fallengelassen.
 
 ~~~text
 /viewnbt compare <Inventar-Slot>
 ~~~
 
-Das Item in der Haupthand wird mit dem Item im angegebenen Slot verglichen. Tab-Vervollständigung schlägt die Slots vor.
+Vergleicht das Item in der Haupthand direkt mit dem Item im angegebenen Slot. Tab-Vervollständigung schlägt Slots vor.
 
-## Vergleichs-GUI
+## Einstellungen
 
-Die GUI wird über `plugins/EthriaAddons/Addons/viewnbtGUI.yml` konfiguriert. Dort kannst du Zeilenzahl, Ablageslots, Vergleichsbutton und Füllmaterial einstellen. Für GUI-Items sind Material, numerische `item-id` (CustomModelData), eine optionale HeadDatabase-ID und ein Fallback-Material verfügbar.
+Die Vergleichs-GUI wird in `Addons/viewnbtGUI.yml` konfiguriert. Dort lassen sich Zeilenzahl, Slots, Vergleichsbutton, Füllmaterial und die Button-Darstellung festlegen. Für Items sind Material, CustomModelData über `item-id`, optionale HeadDatabase-ID und Fallback-Material verfügbar.
 
 ## Berechtigung
 
-- `ethriaaddons.command.viewnbt`: `/viewnbt` und den Itemvergleich verwenden. Standardmäßig OP.
-
-Weitere Themen: [Befehle](Befehle), [Berechtigungen](Berechtigungen).
+- `ethriaaddons.command.viewnbt`: Daten anzeigen und Items vergleichen. Standardmäßig Operatoren.

@@ -37,5 +37,4 @@ Weitere Themen: [Übersicht](Deutsch), [Berechtigungen](Berechtigungen), [Instal
 
 In der AutoMessage-Übersicht zeigt Shift-Linksklick eine Vorschau im eigenen Chat; Rechtsklick öffnet die Details. Die Einstellungen und Scheduler-Ausgabe sind unter [AutoMessage](AutoMessage-de) beschrieben.
 
-Weitere Informationen zu ViewNBT: [Befehl und Vergleichs-GUI](ViewNBT-de).
 

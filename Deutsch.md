@@ -30,6 +30,7 @@ Vault ist eine Plugin-Abhängigkeit. LocateBiome benötigt außerdem einen aktiv
 - [Berechtigungen](Berechtigungen)
 - [Dragon-Egg-Schneider](DragonEggCutter-de)
 - [LocateBiome](LocateBiome-de)
+- [ViewNBT](ViewNBT-de)
 - [HoloPanel-Wiki](HoloPanel-de)
 - [AutoMessage: Funktionen und Konfiguration](AutoMessage-de)
 

@@ -10,6 +10,7 @@ EthriaAddons bundles several addons for Paper servers. Each addon can be enabled
 - **LocateBiome:** Searches for a specified biome in the current world. A successful search charges the configured Vault fee and starts a cooldown.
 - **HoloPanel:** Manages formatted text panels with multiple placements, a GUI editor, and optional CMI or DecentHolograms renderers.
 - **AutoMessage:** Manages server-specific chat messages with a GUI editor, a separate SQLite or MySQL database and timed broadcasts of active messages.
+- **ViewNBT:** Displays serialized item data in a Paper dialog, with clipboard support and an item comparison GUI.
 
 ## Using the addons
 
@@ -30,6 +31,7 @@ Vault is a plugin dependency. LocateBiome also needs an active Vault economy pro
 - [Permissions](Permissions)
 - [Dragon Egg Cutter](DragonEggCutter-en)
 - [LocateBiome](LocateBiome-en)
+- [ViewNBT](ViewNBT-en)
 - [HoloPanel Wiki](HoloPanel-en)
 - [AutoMessage: features and configuration](AutoMessage-en)
 

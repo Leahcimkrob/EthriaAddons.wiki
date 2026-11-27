@@ -10,6 +10,7 @@ Most individual permissions are disabled by default. AutoMessage permissions and
 | ethriaaddons.command.* | Parent permission for all addon commands. | None |
 | ethriaaddons.command.ethriaaddon.reload | Reload configuration and language. | None |
 | ethriaaddons.command.locatebiome.use | Use LocateBiome. | None |
+| ethriaaddons.command.viewnbt | View item data and compare items. | OP |
 | ethriaaddons.command.locatebiome.* | LocateBiome permissions. | None |
 | ethriaaddons.command.dragoneggcutter.give | Give Dragon Egg Cutter items. | None |
 | ethriaaddons.command.dragoneggcutter.* | Dragon Egg Cutter permissions. | None |

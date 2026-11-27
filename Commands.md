@@ -25,6 +25,9 @@ Angle brackets mark required arguments; square brackets mark optional arguments.
 | /automessage config | Open the GUI for interval, order and default text. | ethriaaddons.command.automessage.config |
 | /automessage debug | Show server name and time until the next message. | ethriaaddons.command.automessage.debug |
 | /automessage reload | Reload AutoMessage configuration. | ethriaaddons.command.automessage.reload |
+| /viewnbt | Show serialized data for the item in the main hand. | ethriaaddons.command.viewnbt |
+| /viewnbt compare | Open the comparison GUI for two items. | ethriaaddons.command.viewnbt |
+| <code>/viewnbt compare &lt;Inventory-Slot&gt;</code> | Compare the held item with the item in an inventory slot. | ethriaaddons.command.viewnbt |
 
 HoloPanel deletions can be confirmed with the chat buttons or by typing confirm or cancel while the prompt is open. These responses are intercepted. /holopanel reload reloads holograms; use /ethriaaddon reload for configuration changes.
 
