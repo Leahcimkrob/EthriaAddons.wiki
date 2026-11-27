@@ -61,4 +61,6 @@
     - [AutoMessage commands](AutoMessage-Commands-en)
     - [Permissions](Permissions#automessage)
   - ViewNBT
-    - [ViewNBT (English)](ViewNBT-en)
+    - [Übersicht](ViewNBT-en)
+    - [Befehl](ViewNBT-en#befehl)
+    - [Berechtigung](ViewNBT-en#berechtigung)
