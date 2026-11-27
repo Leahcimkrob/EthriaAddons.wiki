@@ -4,6 +4,10 @@
 
 ViewNBT zeigt die serialisierten Daten des Items in der Haupthand in einem Paper-Dialog. Der Inhalt kann in die Zwischenablage kopiert werden. Items lassen sich über eine Vergleichs-GUI gegenüberstellen; der Dialog zeigt die Unterschiede und bietet ebenfalls eine Kopierfunktion.
 
+## Einstellungen
+
+Die Vergleichs-GUI wird in `Addons/viewnbtGUI.yml` konfiguriert. Dort lassen sich Zeilenzahl, Slots, Vergleichsbutton, Füllmaterial und die Button-Darstellung festlegen. Für Items sind Material, CustomModelData über `item-id`, optionale HeadDatabase-ID und Fallback-Material verfügbar.
+
 ## Befehl
 
 ~~~text
@@ -23,10 +27,6 @@ Zeigt die serialisierten Daten des Items in der Haupthand, ohne es zu verändern
 ~~~
 
 Vergleicht das Item in der Haupthand direkt mit dem Item im angegebenen Slot. Tab-Vervollständigung schlägt Slots vor.
-
-## Einstellungen
-
-Die Vergleichs-GUI wird in `Addons/viewnbtGUI.yml` konfiguriert. Dort lassen sich Zeilenzahl, Slots, Vergleichsbutton, Füllmaterial und die Button-Darstellung festlegen. Für Items sind Material, CustomModelData über `item-id`, optionale HeadDatabase-ID und Fallback-Material verfügbar.
 
 ## Berechtigung
 
