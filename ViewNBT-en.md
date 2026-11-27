@@ -4,6 +4,10 @@
 
 ViewNBT displays serialized data for the item in your main hand in a Paper dialog. The contents can be copied to the clipboard. Items can be compared in a GUI; the dialog shows the differences and also provides a copy button.
 
+## Settings
+
+Configure the comparison GUI in `Addons/viewnbtGUI.yml`. You can set the row count, slots, comparison button, filler material and button appearance. Items support a material, CustomModelData through `item-id`, an optional HeadDatabase ID and a fallback material.
+
 ## Command
 
 ~~~text
@@ -23,10 +27,6 @@ Opens a GUI with two item slots. Place both items there and click **Compare**. O
 ~~~
 
 Compares the item in your main hand directly with the item in the specified slot. Tab completion suggests slots.
-
-## Settings
-
-Configure the comparison GUI in `Addons/viewnbtGUI.yml`. You can set the row count, slots, comparison button, filler material and button appearance. Items support a material, CustomModelData through `item-id`, an optional HeadDatabase ID and a fallback material.
 
 ## Permission
 
