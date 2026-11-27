@@ -30,7 +30,9 @@
     - [AutoMessage-Befehle](AutoMessage-Befehle-de)
     - [Berechtigungen](Berechtigungen#automessage)
   - ViewNBT
-    - [ViewNBT (Deutsch)](ViewNBT-de)
+    - [Übersicht](ViewNBT-de)
+    - [Befehl](ViewNBT-de#befehl)
+    - [Berechtigung](ViewNBT-de#berechtigung)
 - English
   - [Overview](English)
   - [Install and first steps](Install-English)
