@@ -29,6 +29,8 @@
     - [Effekte und Formatierung](AutoMessage-Effekte-de)
     - [AutoMessage-Befehle](AutoMessage-Befehle-de)
     - [Berechtigungen](Berechtigungen#automessage)
+  - ViewNBT
+    - [Befehl und Vergleich](ViewNBT-de)
 - English
   - [Overview](English)
   - [Install and first steps](Install-English)

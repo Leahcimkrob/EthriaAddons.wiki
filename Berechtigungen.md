@@ -10,6 +10,7 @@ Die meisten Einzelberechtigungen sind standardmäßig deaktiviert. Die AutoMessa
 | ethriaaddons.command.* | Sammelberechtigung für alle Addon-Befehle. | Keine |
 | ethriaaddons.command.ethriaaddon.reload | Konfiguration und Sprache neu laden. | Keine |
 | ethriaaddons.command.locatebiome.use | LocateBiome verwenden. | Keine |
+| ethriaaddons.command.viewnbt | Itemdaten anzeigen und Items vergleichen. | OP |
 | ethriaaddons.command.locatebiome.* | LocateBiome-Berechtigungen. | Keine |
 | ethriaaddons.command.dragoneggcutter.give | Dragon-Egg-Schneider-Items ausgeben. | Keine |
 | ethriaaddons.command.dragoneggcutter.* | Dragon-Egg-Schneider-Berechtigungen. | Keine |

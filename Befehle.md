@@ -25,6 +25,9 @@ Pflichtangaben stehen in Winkelklammern; eckige Klammern kennzeichnen optionale 
 | /automessage config | GUI für Intervall, Reihenfolge und Standardtext öffnen. | ethriaaddons.command.automessage.config |
 | /automessage debug | Servername und Zeit bis zur nächsten Nachricht anzeigen. | ethriaaddons.command.automessage.debug |
 | /automessage reload | AutoMessage-Konfiguration neu laden. | ethriaaddons.command.automessage.reload |
+| /viewnbt | Serialisierte Daten des Items in der Haupthand anzeigen. | ethriaaddons.command.viewnbt |
+| /viewnbt compare | Vergleichs-GUI für zwei Items öffnen. | ethriaaddons.command.viewnbt |
+| <code>/viewnbt compare &lt;Inventar-Slot&gt;</code> | Item in der Haupthand mit einem Inventar-Slot vergleichen. | ethriaaddons.command.viewnbt |
 
 HoloPanel-Löschungen werden im Chat durch die Schaltflächen bestätigt oder durch die Eingabe von confirm bzw. cancel abgebrochen. Diese Antworten werden während der offenen Abfrage abgefangen. /holopanel reload lädt Hologramme neu; für Konfigurationsänderungen verwende /ethriaaddon reload.
 
@@ -33,4 +36,6 @@ Befehls-Aliasse können in command_aliases in config.yml eingerichtet werden. St
 Weitere Themen: [Übersicht](Deutsch), [Berechtigungen](Berechtigungen), [Installation](Install-Deutsch).
 
 In der AutoMessage-Übersicht zeigt Shift-Linksklick eine Vorschau im eigenen Chat; Rechtsklick öffnet die Details. Die Einstellungen und Scheduler-Ausgabe sind unter [AutoMessage](AutoMessage-de) beschrieben.
+
+Weitere Informationen zu ViewNBT: [Befehl und Vergleichs-GUI](ViewNBT-de).
 
