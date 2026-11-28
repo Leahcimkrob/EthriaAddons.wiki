@@ -12,6 +12,10 @@
     - [Übersicht und Einstellungen](LocateBiome-de#aktivierung-und-einstellungen)
     - [Befehl](LocateBiome-de#befehl)
     - [Berechtigung](LocateBiome-de#berechtigung)
+  - BlockDataKeeper
+    - [Aktivierung und Datenbank](BlockDataKeeper-de#aktivierung-und-datenbank)
+    - [Datenbankeinträge prüfen](BlockDataKeeper-de#datenbankeinträge-prüfen)
+    - [Berechtigung](BlockDataKeeper-de#berechtigung)
   - Dragon-Egg-Schneider
     - [Aktivierung und Schutz](DragonEggCutter-de#aktivierung-und-schutz)
     - [Items konfigurieren](DragonEggCutter-de#items-konfigurieren)
